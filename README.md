@@ -1,3 +1,3 @@
 # DOPA-DEMO
 First git repository
-Author-DOPA
+Author-DOPA DJ
